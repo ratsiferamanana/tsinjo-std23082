@@ -110,19 +110,6 @@ jacocoTestReport {
 dependencies {
     implementation 'org.springframework.boot:spring-boot-starter-web'
 
-
-    //  Pour le support de Thymeleaf (interface HTML)
-    implementation 'org.springframework.boot:spring-boot-starter-thymeleaf'
-
-    // Pour l’accès à la base de données avec JPA
-    implementation 'org.springframework.boot:spring-boot-starter-data-jpa'
-
-    // Driver PostgreSQL pour la base de données (prod / preprod)
-    runtimeOnly 'org.postgresql:postgresql'
-
-    // (Optionnel) Base de données embarquée pour les tests
-    testImplementation 'com.h2database:h2'
-
     implementation 'com.fasterxml.jackson.datatype:jackson-datatype-jsr310'
 
     implementation 'com.amazonaws.serverless:aws-serverless-java-container-springboot3:2.1.0'
